@@ -162,7 +162,8 @@ Rows: first cost, energy (PV), maintenance (PV), salvage credit (PV),
 Inline SVG. Two lines, cumulative present-value cost from year 0 to
 year N, one per product. A vertical marker at the simple-payback year,
 with the region to its right shaded and labeled "payback stops
-counting here." Where the lines cross, that crossing is the visual
+counting here." When payback is undefined or beyond the study
+period, the marker and shading are omitted. Where the lines cross, that crossing is the visual
 answer to "what happens after the payback period?"
 
 ### Year-by-year table
@@ -220,7 +221,11 @@ pass/fail. Cases include:
 - Salvage credit sign and discounting.
 - Each simple-payback edge case: equal first costs, negative savings,
   payback beyond the study period.
-- Discounted payback ≥ simple payback whenever both are finite.
+- With zero escalation and a positive discount rate, discounted
+  payback ≥ simple payback. (This does *not* hold in general: when
+  energy escalation exceeds the discount rate, escalated savings can
+  outrun discounting and discounted payback comes in sooner. Worth
+  showing students, not asserting as a law.)
 - Bisection finds a known crossover and correctly reports absence.
 
 ## Out of scope
