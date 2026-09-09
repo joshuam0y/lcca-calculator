@@ -43,6 +43,16 @@ site. Charts are inline SVG.
 | Discount rate, d | 0–20 % | 6 % |
 | General inflation, i | 0–10 % | 2.5 % |
 | Energy escalation, e | 0–12 % | 4 % |
+| Payback hurdle | 1–10 yr | 3 |
+
+### Amendment (2026-09-09)
+
+The original spec left "which product does payback pick?" undefined.
+Comparing payback against the study period is not how the method is
+used in practice, so a **payback hurdle** input was added: payback
+endorses the higher-first-cost option only when it pays back within
+the hurdle. This is what makes the verdict banner able to say
+anything at all.
 
 ## Money convention
 
