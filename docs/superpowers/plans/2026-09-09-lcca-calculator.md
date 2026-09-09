@@ -56,7 +56,7 @@ The spec did not define which product simple payback *picks*. Comparing payback 
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test",
     "build": "node build.js"
   }
 }
