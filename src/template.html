@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life-Cycle Cost vs. Simple Payback</title>
+<style><!--STYLES--></style>
+</head>
+<body>
+<main>
+  <header class="page-head">
+    <h1>Life-Cycle Cost vs. Simple Payback</h1>
+    <p class="sub">Two products, one decision. Change the assumptions and watch the recommendation change with them.</p>
+  </header>
+
+  <section class="panel">
+    <label class="preset-row">
+      <span>Case study</span>
+      <select id="preset"></select>
+    </label>
+    <p id="preset-note" class="note"></p>
+  </section>
+
+  <section class="products">
+    <div class="product" id="col-a"></div>
+    <div class="product" id="col-b"></div>
+  </section>
+
+  <section class="panel sliders" id="sliders"></section>
+
+  <section id="verdict" class="verdict"></section>
+
+  <section class="panel">
+    <h2>Present-value breakdown</h2>
+    <div class="scroll"><table id="breakdown"></table></div>
+  </section>
+
+  <section class="panel">
+    <h2>Cumulative cost of ownership</h2>
+    <div id="chart"></div>
+    <p class="note">Each line is the running present-value cost of owning that product. Where they cross is the answer payback cannot see.</p>
+  </section>
+
+  <section id="caveats"></section>
+
+  <section class="panel">
+    <div class="row-between">
+      <h2>Year-by-year detail</h2>
+      <button id="csv" type="button">Download CSV</button>
+    </div>
+    <p class="note">These columns are laid out the way you would build them in a spreadsheet.</p>
+    <details><summary>Show the year-by-year tables</summary><div id="years"></div></details>
+  </section>
+
+  <footer class="page-foot">
+    <p>Teaching tool. Simplified on purpose: no replacement, taxes, depreciation, or financing.</p>
+  </footer>
+</main>
+<script><!--LCCA--></script>
+<script><!--PRESETS--></script>
+<script><!--APP--></script>
+</body>
+</html>
