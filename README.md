@@ -46,5 +46,3 @@ stub.
 
     npm test        # node --test (30 tests)
     npm run build   # inline src/ into lcca-calculator.html and index.html
-
-Design notes and the implementation plan are in `docs/superpowers/`.
